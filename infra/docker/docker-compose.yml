@@ -245,7 +245,7 @@ services:
   # ──────────────── One-shot backup (backup profile) ────────────────
   backup:
     profiles: ["backup"]
-    image: postgres:18-alpine
+    image: postgres:19-alpine
     container_name: citevyn-backup
     logging: *default-logging
     restart: "no"
